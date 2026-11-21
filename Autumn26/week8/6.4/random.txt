@@ -1,0 +1,14 @@
+Find bowden cables that aren’t bike brake cable - Michael?
+Find some cheap motors to try out (Find a range of different ones) - Wali
+QDD?
+2 people CAD some design (Use scaled model of arm on GD) - Ed, Alim, Nora?
+Make sure it can be strapped on and off the arm using velcro
+Cable
+Hold motor
+Hold wire tension
+Motor
+Hinge + motor
+⅔ on Sensors
+FSR (force sense resistor) - Cain
+SEA (serial elastic actuator) - chenhao
+IMU (chosen and waiting for it to be bought)
